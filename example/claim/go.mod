@@ -1,12 +1,12 @@
 module claim
 
-go 1.20
+go 1.24.0
 
 require github.com/ethereum-optimism/cannon/preimage v0.0.0
 
 require (
-	golang.org/x/crypto v0.8.0 // indirect
-	golang.org/x/sys v0.7.0 // indirect
+	golang.org/x/crypto v0.45.0 // indirect
+	golang.org/x/sys v0.38.0 // indirect
 )
 
 replace github.com/ethereum-optimism/cannon/preimage v0.0.0 => ../../preimage
